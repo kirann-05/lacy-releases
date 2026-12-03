@@ -6,6 +6,16 @@
     <description>Lacy beta updates</description>
     <language>en</language>
     <item>
+      <title>Lacy 2.0.3 (build 9)</title>
+      <pubDate>Thu, 03 Dec 2026 21:36:25 GMT</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>2.0.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>notch</sparkle:channel>
+      <description><![CDATA[<p>The player shows what you&#x27;re actually watching.</p><ul><li>Hovering over a YouTube thumbnail, or a video autoplaying in your X feed, no longer replaces the video you&#x27;re watching in the notch. If the other video keeps playing, Lacy switches to it; when it stops, Lacy goes back to yours</li></ul>]]></description>
+      <enclosure url="https://github.com/kirann-05/lacy-releases/releases/download/v2.0.3-9/Lacy-2.0.3-9.dmg" sparkle:edSignature="WUPA9bdcWs9m76X+XfEfzRS8epvu+AAdWoVV3lhsmxFOp0PaVjFSKTG+pKCaKL+KXqNm96L/nCqwtpCM0yLRBg==" length="5194004" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Lacy 1.1.4 (build 7.2)</title>
       <pubDate>Sat, 21 Nov 2026 14:45:59 GMT</pubDate>
       <sparkle:version>7.2</sparkle:version>
