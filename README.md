@@ -1,8 +1,8 @@
 # Lacy
 
-Your Mac's notch, alive. Lacy turns the notch into a live, glanceable island for music, calendar, files, timers, and more, with smooth native animations and almost no battery cost.
+Your Mac's notch, alive. Lacy is a free notch app for MacBook. It turns the notch into a small pill for music, your calendar, files, timers and quick AI questions.
 
-**Free.** ⬇️ **[Download the latest Lacy (.dmg)](../../releases/latest)**
+**Free.** ⬇️ **[Download the latest Lacy (.dmg)](../../releases/latest)** for MacBooks with a notch. Any other Mac: **[get Lacy 1.1](https://getlacy.app/#which-lacy)**.
 
 Website: **[getlacy.app](https://getlacy.app/)**
 
@@ -16,11 +16,17 @@ You only do this once. After that Lacy keeps itself up to date (menu → **Check
 ## Requirements
 - macOS 14 Sonoma or later
 - Apple silicon or Intel
-- Made for MacBooks with a notch. On other Macs it sits at the top of the screen.
+- Lacy 2 is for MacBooks with a notch, the 2026 MacBook Pro included. Every other Mac gets Lacy 1.1, which draws its own pill under the menu bar.
 
 ## Privacy
 - No analytics, no account.
-- When a music player doesn't provide cover art, Lacy looks it up by title and artist (Apple iTunes Search or Spotify).
+- Lacy goes online for:
+  - covers: the song's title and artist go to Apple's music catalogue, a Spotify track's ID to Spotify, a video's ID to YouTube
+  - lyrics from LRCLIB, if you turn them on
+  - the AI icons in Ask, from Google
+  - calendars you add by link
+  - updates, from GitHub
+- What you type in Ask goes to the AI you picked.
 - Calendar links, clipboard history and settings stay on your Mac.
 
 ---
