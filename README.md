@@ -4,7 +4,7 @@ Your Mac's notch, alive. Lacy turns the notch into a live, glanceable island for
 
 **Free.** ⬇️ **[Download the latest Lacy (.dmg)](../../releases/latest)**
 
-Website: **[kirann-05.github.io/getlacy](https://kirann-05.github.io/getlacy/)**
+Website: **[getlacy.app](https://getlacy.app/)**
 
 ## Install
 1. Download the latest `Lacy-….dmg` from Releases and drag **Lacy** into **Applications**.
