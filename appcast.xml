@@ -6,6 +6,16 @@
     <description>Lacy beta updates</description>
     <language>en</language>
     <item>
+      <title>Lacy 2.1 (build 10)</title>
+      <pubDate>Mon, 28 Dec 2026 22:21:17 GMT</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>notch</sparkle:channel>
+      <description><![CDATA[<p>A new look, and a notch that does more.</p><ul><li>A new look for every page: the player, Home, Calendar, Shelf, Tools, Ask, Snake and the lock screen</li><li>Join a call from the notch when a meeting with a link is about to start</li><li>AirPods show left, right and case battery when they connect</li><li>Fade out: the music fades, pauses, and your Mac can go to sleep. Find it in Tools</li><li>Weather on Home, if you turn it on</li><li>Downloads can land in the Shelf, if you turn it on</li><li>Your week in music, every Sunday evening</li><li>Claude Code, Codex and Antigravity can tell you in the notch when they&#x27;re done or need you, if you turn it on. Grok Build can tell you when it&#x27;s done</li><li>What&#x27;s new and updates now show in the notch</li><li>Volume and brightness: a bar you can drag, or a small one beside the notch</li><li>Calendar shows this week or the whole month</li><li>Synced lyrics follow each song more closely</li><li>Fixed: Lacy could quit when the lock screen player opened with no cover</li></ul>]]></description>
+      <enclosure url="https://github.com/kirann-05/lacy-releases/releases/download/v2.1-10/Lacy-2.1-10.dmg" sparkle:edSignature="z6OY+q6Qg0W+dg9Mp1rzNELHMUnsSlsXfdtM8lxvh1IDacI6Qu8KEvuLLu6tmmeb3lmf8QI/jsSM+pkWB+AIDA==" length="14989272" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Lacy 2.0.3 (build 9)</title>
       <pubDate>Thu, 03 Dec 2026 21:36:25 GMT</pubDate>
       <sparkle:version>9</sparkle:version>
