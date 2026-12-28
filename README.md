@@ -25,6 +25,7 @@ You only do this once. After that Lacy keeps itself up to date (menu → **Check
   - lyrics from LRCLIB, if you turn them on
   - the AI icons in Ask, from Google
   - calendars you add by link
+  - weather, if you pick a place: where it is, rounded to about 1 km, goes to MET Norway, and Apple looks up a city you type
   - updates, from GitHub
 - What you type in Ask goes to the AI you picked.
 - Calendar links, clipboard history and settings stay on your Mac.
