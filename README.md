@@ -4,6 +4,8 @@ Your Mac's notch, alive. Lacy is a free notch app for MacBook. It turns the notc
 
 **Free.** ⬇️ **[Download the latest Lacy (.dmg)](../../releases/latest)** for MacBooks with a notch. Any other Mac: **[get Lacy 1.1](https://getlacy.app/#which-lacy)**.
 
+Free to use, not open source.
+
 Website: **[getlacy.app](https://getlacy.app/)**
 
 ## Install
